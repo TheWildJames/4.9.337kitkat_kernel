@@ -1,3 +1,4 @@
+subdir-ccflags-y += -I$(srctree)/drivers/battery_v2
 obj-$(CONFIG_BATTERY_SAMSUNG)	+= sec_battery.o
 obj-$(CONFIG_BATTERY_SAMSUNG)	+= sec_battery_ttf.o
 obj-$(CONFIG_OF)		+= sec_adc.o

@@ -1,4 +1,5 @@
 ccflags-y += -Idrivers/media/platform/msm/camera_v2-legacy
+ccflags-y += -I$(srctree)/drivers/media/platform/msm/camera_v2-legacy/isp
 ccflags-y += -Idrivers/media/platform/msm/camera_v2-legacy/sensor/io
 ccflags-y += -Idrivers/media/platform/msm/camera_v2-legacy/common/
 ifeq ($(CONFIG_MSM_ISP_V1),y)
